@@ -1,10 +1,10 @@
-## Steps for a program to install
+## Steps for programs to install
 * Add program name to commands in loadDefaultPrograms
 * Add entry in filesystem in database
 * Add entry in programs table containing same content_id as in home.
 * Upload program to programs table record.
 
-## Things program must have
+## Things programs must have
 * Be written in javascript
 * No possible infinite loops (including event listeners)
 * Save lines[] and replace them when done
