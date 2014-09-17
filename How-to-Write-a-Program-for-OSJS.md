@@ -19,6 +19,7 @@
 * evaluateExpression(expression, tokenList) global function
 * interrupt global integer variable which shows the most recent keyboard interrupt received
 * DEBUG global bool variable which shows whether the OS is in debug mode.
+* XMLHttpRequest objects to interact with getFile.php/setFile.php/pathExists.php pages.
 
 ## Things programs may be able to use in the future
 * mouse interrupt
